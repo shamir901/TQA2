@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">角色</string>
+    <string name="attributes">属性</string>
+    <string name="skills">技能</string>
+    <string name="misc">杂项</string>
+    <string name="vaults">仓库</string>
+    <string name="choose_save_folder">选择存档文件夹</string>
+    <string name="save">保存</string>
+    <string name="reclaim_all">全部回收</string>
+    <string name="reclaim_1">回收 1</string>
+    <string name="archived">已归档</string>
+    <string name="mobile_save">手机存档</string>
+    <string name="new_vault">新建仓库</string>
+    <string name="create">创建</string>
+    <string name="delete">删除</string>
+</resources>
