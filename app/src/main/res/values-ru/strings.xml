@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">Персонажи</string>
+    <string name="attributes">Атрибуты</string>
+    <string name="skills">Навыки</string>
+    <string name="misc">Разное</string>
+    <string name="vaults">Хранилища</string>
+    <string name="choose_save_folder">Выбрать папку сохранений</string>
+    <string name="save">Сохранить</string>
+    <string name="reclaim_all">Вернуть все</string>
+    <string name="reclaim_1">Вернуть 1</string>
+    <string name="archived">В архиве</string>
+    <string name="mobile_save">Мобильное сохранение</string>
+    <string name="new_vault">Новое хранилище</string>
+    <string name="create">Создать</string>
+    <string name="delete">Удалить</string>
+</resources>
