@@ -40,6 +40,8 @@ class FileDataMap {
 
     fun isEmpty() = pendingChanges.isEmpty()
 
+    fun isNotEmpty() = pendingChanges.isNotEmpty()
+
     fun clear() {
         pendingChanges.clear()
     }
