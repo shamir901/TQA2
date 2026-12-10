@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">Charaktere</string>
+    <string name="attributes">Attribute</string>
+    <string name="skills">Fähigkeiten</string>
+    <string name="misc">Sonstiges</string>
+    <string name="vaults">Depots</string>
+    <string name="choose_save_folder">Spielstand-Ordner wählen</string>
+    <string name="save">Speichern</string>
+    <string name="reclaim_all">Alle zurückholen</string>
+    <string name="reclaim_1">1 zurückholen</string>
+    <string name="archived">Archiviert</string>
+    <string name="mobile_save">Mobiler Spielstand</string>
+    <string name="new_vault">Neues Depot</string>
+    <string name="create">Erstellen</string>
+    <string name="delete">Löschen</string>
+</resources>
