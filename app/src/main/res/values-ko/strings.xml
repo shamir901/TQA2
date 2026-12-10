@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">캐릭터</string>
+    <string name="attributes">속성</string>
+    <string name="skills">스킬</string>
+    <string name="misc">기타</string>
+    <string name="vaults">창고</string>
+    <string name="choose_save_folder">세이브 폴더 선택</string>
+    <string name="save">저장</string>
+    <string name="reclaim_all">모두 회수</string>
+    <string name="reclaim_1">1 회수</string>
+    <string name="archived">보관됨</string>
+    <string name="mobile_save">모바일 세이브</string>
+    <string name="new_vault">새 창고</string>
+    <string name="create">만들기</string>
+    <string name="delete">삭제</string>
+</resources>

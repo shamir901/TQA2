@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">キャラクター</string>
+    <string name="attributes">属性</string>
+    <string name="skills">スキル</string>
+    <string name="misc">その他</string>
+    <string name="vaults">倉庫</string>
+    <string name="choose_save_folder">セーブフォルダを選択</string>
+    <string name="save">保存</string>
+    <string name="reclaim_all">すべて回収</string>
+    <string name="reclaim_1">1 回収</string>
+    <string name="archived">アーカイブ済み</string>
+    <string name="mobile_save">モバイルセーブ</string>
+    <string name="new_vault">新しい倉庫</string>
+    <string name="create">作成</string>
+    <string name="delete">削除</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- stylized TQ gold greek helmet crest -->
+    <path
+        android:fillColor="#FFC8A24A"
+        android:pathData="M54,24 C36,24 28,36 28,52 L28,84 L36,84 L36,54 C36,42 42,32 54,32 C66,32 72,42 72,54 L72,84 L80,84 L80,52 C80,36 72,24 54,24 Z"/>
+    <path
+        android:fillColor="#FFB08D57"
+        android:pathData="M44,60 L64,60 L64,70 L44,70 Z"/>
+</vector>

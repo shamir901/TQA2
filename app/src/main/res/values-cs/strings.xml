@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">Postavy</string>
+    <string name="attributes">Atributy</string>
+    <string name="skills">Dovednosti</string>
+    <string name="misc">Různé</string>
+    <string name="vaults">Treasury</string>
+    <string name="choose_save_folder">Vybrat složku uložení</string>
+    <string name="save">Uložit</string>
+    <string name="reclaim_all">Získat vše</string>
+    <string name="reclaim_1">Získat 1</string>
+    <string name="archived">Archivováno</string>
+    <string name="mobile_save">Mobilní uložení</string>
+    <string name="new_vault">Nová treasury</string>
+    <string name="create">Vytvořit</string>
+    <string name="delete">Smazat</string>
+</resources>

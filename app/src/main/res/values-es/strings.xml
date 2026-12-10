@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">Personajes</string>
+    <string name="attributes">Atributos</string>
+    <string name="skills">Habilidades</string>
+    <string name="misc">Varios</string>
+    <string name="vaults">Bóvedas</string>
+    <string name="choose_save_folder">Elegir carpeta de guardado</string>
+    <string name="save">Guardar</string>
+    <string name="reclaim_all">Recuperar todo</string>
+    <string name="reclaim_1">Recuperar 1</string>
+    <string name="archived">Archivado</string>
+    <string name="mobile_save">Guardado móvil</string>
+    <string name="new_vault">Nueva bóveda</string>
+    <string name="create">Crear</string>
+    <string name="delete">Eliminar</string>
+</resources>
