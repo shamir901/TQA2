@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TQ Respec</string>
+    <string name="characters">Characters</string>
+    <string name="attributes">Attributes</string>
+    <string name="skills">Skills</string>
+    <string name="misc">Misc</string>
+    <string name="vaults">Vaults</string>
+    <string name="choose_save_folder">Choose save folder</string>
+    <string name="save">Save</string>
+    <string name="reclaim_all">Reclaim all</string>
+    <string name="reclaim_1">Reclaim 1</string>
+    <string name="archived">Archived</string>
+    <string name="mobile_save">Mobile save</string>
+    <string name="new_vault">New vault</string>
+    <string name="create">Create</string>
+    <string name="delete">Delete</string>
+</resources>
